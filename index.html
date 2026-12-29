@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BT Web Studio por Bruno Tovar. Desarrollo de plataformas web a medida, tiendas online y experiencias interactivas modernas y 100% responsive." />
+  <title>BT Web Studio · Bruno Tovar | Desarrollo Web a Medida</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Hoja de estilos principal -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- =========================================================
+       BARRA DE NAVEGACIÓN FIJA
+       ========================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#inicio" class="navbar__logo" aria-label="BT Web Studio - Ir al inicio">
+        <span class="navbar__logo-mark" aria-hidden="true">BT</span>
+        <span class="navbar__logo-text">BT Web Studio</span>
+      </a>
+
+      <!-- Menú de navegación escritorio / móvil -->
+      <nav class="navbar__nav" id="nav-menu" aria-label="Navegación principal">
+        <ul class="navbar__links">
+          <li class="navbar__theme-item">
+            <button
+              type="button"
+              class="theme-toggle"
+              id="theme-toggle"
+              aria-label="Cambiar a modo claro"
+              title="Cambiar tema (Claro / Oscuro)"
+            >
+              <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="4" />
+                <path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+              </svg>
+              <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
+              </svg>
+            </button>
+          </li>
+          <li><a href="#inicio" class="navbar__link">Inicio</a></li>
+          <li><a href="#sobre-mi" class="navbar__link">Sobre mí</a></li>
+          <li><a href="#proyectos" class="navbar__link">Proyectos</a></li>
+          <li><a href="#contacto" class="navbar__link">Contacto</a></li>
+        </ul>
+        <a href="#contacto" class="btn btn--primary btn--sm navbar__cta">Hablemos</a>
+      </nav>
+
+      <!-- Botón hamburguesa para móviles -->
+      <button
+        type="button"
+        class="navbar__toggle"
+        id="nav-toggle"
+        aria-label="Abrir menú de navegación"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         SECCIÓN HERO (INICIO)
+         ========================================================= -->
+    <section class="hero" id="inicio">
+      <div class="hero__bg-glow" aria-hidden="true"></div>
+      <div class="hero__bg-grid" aria-hidden="true"></div>
+
+      <div class="container hero__content">
+        <div class="hero__badge reveal">
+          <span class="hero__badge-dot" aria-hidden="true"></span>
+          Disponible para nuevos proyectos · Atención en español e inglés
+        </div>
+
+        <h1 class="hero__title reveal">
+          Transformo ideas en <span class="text-gradient">soluciones web reales</span> y funcionales.
+        </h1>
+
+        <p class="hero__subtitle reveal">
+          Soy Bruno Tovar, desarrollador web enfocado en crear plataformas a medida, tiendas online y experiencias interactivas que ayudan a negocios y personas a destacar en internet.
+        </p>
+
+        <div class="hero__actions reveal">
+          <a href="#proyectos" class="btn btn--primary">
+            Ver Proyectos
+            <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </a>
+          <a href="#contacto" class="btn btn--secondary">Contactar ahora</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECCIÓN SOBRE MÍ Y CONFIANZA
+         ========================================================= -->
+    <section class="section about" id="sobre-mi">
+      <div class="container">
+        <div class="about__layout">
+          <div class="about__intro reveal">
+            <span class="section__eyebrow">Sobre mí</span>
+            <h2 class="section__title">Enfoque directo en resultados, claridad y confianza.</h2>
+            <p class="about__text">
+              En <strong>BT Web Studio</strong> trabajo contigo de forma directa, sin intermediarios ni tecnicismos innecesarios. Cada proyecto nace escuchando lo que tu negocio realmente necesita para vender más, automatizar procesos o ofrecer una experiencia memorable a tus clientes.
+            </p>
+            <p class="about__text">
+              Cuento con sólida experiencia en atención al cliente (tanto en <strong>español como en inglés</strong>), lo que garantiza un trato transparente, seguimiento constante y soluciones prácticas pensadas para el usuario final.
+            </p>
+          </div>
+
+          <!-- 3 tarjetas pequeñas de valor añadido -->
+          <div class="value-grid">
+            <article class="value-card reveal">
+              <div class="value-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 12l8-4.5M12 12v9M12 12L4 7.5" />
+                </svg>
+              </div>
+              <h3 class="value-card__title">100% a Medida</h3>
+              <p class="value-card__desc">Diseños únicos adaptados a cada negocio.</p>
+            </article>
+
+            <article class="value-card reveal">
+              <div class="value-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" />
+                </svg>
+              </div>
+              <h3 class="value-card__title">Soporte Directo</h3>
+              <p class="value-card__desc">Comunicación clara de principio a fin.</p>
+            </article>
+
+            <article class="value-card reveal">
+              <div class="value-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <h3 class="value-card__title">Rápido y Responsable</h3>
+              <p class="value-card__desc">Optimizado para celulares y computadoras.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECCIÓN PORTAFOLIO DE PROYECTOS
+         ========================================================= -->
+    <!--
+      CÓMO EDITAR LOS PROYECTOS:
+      1. Imágenes: Guarda tus capturas reales en ./assets/ con estos nombres:
+         - ./assets/titan-gym.png
+         - ./assets/mimostore.png
+         - ./assets/adviento.png
+         - ./assets/experiencias-web.png
+         Si aún no subes el archivo .png, se mostrará automáticamente el mockup SVG de respaldo.
+      2. Enlaces en vivo: Reemplaza href="#" por la URL real de cada proyecto (o edita PROJECTS_DATA en script.js).
+    -->
+    <section class="section projects" id="proyectos">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">Portafolio</span>
+          <h2 class="section__title">Proyectos reales en funcionamiento</h2>
+          <p class="section__subtitle">
+            Soluciones diseñadas para resolver problemas concretos de gestión, ventas y experiencias digitales.
+          </p>
+        </div>
+
+        <div class="projects__grid">
+          <!-- Proyecto 1: Titan Gym -->
+          <article class="project-card reveal">
+            <div class="project-card__top">
+              <span class="project-card__tag">Sistema Web / Gestión</span>
+              <span class="project-card__badge">8 capturas</span>
+            </div>
+            <div class="project-card__media">
+              <img
+                src="./assets/titan-gym/01-dashboard.png"
+                onerror="this.onerror=null; this.src='./assets/titan-gym.svg';"
+                alt="Panel principal (Dashboard) de Titan Gym"
+                class="project-card__img"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Titan Gym</h3>
+              <p class="project-card__desc">
+                Sistema web de administración para gimnasios. Incluye gestión de miembros, control de roles de acceso, panel de auditoría y branding personalizable.
+              </p>
+              <div class="project-card__actions">
+                <button type="button" class="btn btn--primary btn--sm" data-project-modal="titan-gym">
+                  Ver más sobre el proyecto
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 2: MimoStore -->
+          <article class="project-card reveal">
+            <div class="project-card__top">
+              <span class="project-card__tag">E-commerce</span>
+              <span class="project-card__badge">8 capturas</span>
+            </div>
+            <div class="project-card__media">
+              <img
+                src="./assets/MimoStore/01-catalogo.png"
+                onerror="this.onerror=null; this.src='./assets/mimostore.svg';"
+                alt="Catálogo principal de MimoStore"
+                class="project-card__img"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">MimoStore</h3>
+              <p class="project-card__desc">
+                Plataforma e-commerce completa para venta al detal y al mayor. Cuenta con cuentas de usuario, panel de administración con auditoría y gestión de envíos (MRW, ZOOM y retiro local).
+              </p>
+              <div class="project-card__actions">
+                <button type="button" class="btn btn--primary btn--sm" data-project-modal="mimostore">
+                  Ver más sobre el proyecto
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 3: Nuestro Diciembre -->
+          <article class="project-card reveal">
+            <div class="project-card__top">
+              <span class="project-card__tag">Web Interactiva</span>
+              <span class="project-card__badge">2 capturas</span>
+            </div>
+            <div class="project-card__media">
+              <img
+                src="./assets/adviento/01-adviento.png"
+                onerror="this.onerror=null; this.src='./assets/nuestro-diciembre.svg';"
+                alt="Vista principal del calendario de adviento interactivo"
+                class="project-card__img"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Nuestro Diciembre (Adviento Interactivo)</h3>
+              <p class="project-card__desc">
+                Aplicación web interactiva de calendario de adviento con desbloqueo diario automático a medianoche, personalización de mensajes y modo editor integrado.
+              </p>
+              <div class="project-card__actions">
+                <button type="button" class="btn btn--primary btn--sm" data-project-modal="nuestro-diciembre">
+                  Ver más sobre el proyecto
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 4: Experiencias Web Personalizadas -->
+          <article class="project-card reveal">
+            <div class="project-card__top">
+              <span class="project-card__tag">Diseño a Medida</span>
+              <span class="project-card__badge">3 capturas</span>
+            </div>
+            <div class="project-card__media">
+              <img
+                src="./assets/Dedicatorias/01-pin-acceso.png"
+                onerror="this.onerror=null; this.src='./assets/experiencias-web.svg';"
+                alt="Acceso protegido por PIN y estética a medida"
+                class="project-card__img"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Experiencias Web Personalizadas</h3>
+              <p class="project-card__desc">
+                Desarrollo de páginas interactivas a medida con reproductores de audio integrados, animaciones y diseño exclusivo para eventos y regalos digitales.
+              </p>
+              <div class="project-card__actions">
+                <button type="button" class="btn btn--primary btn--sm" data-project-modal="experiencias-web">
+                  Ver más sobre el proyecto
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECCIÓN DE CONTACTO DIRECTO
+         ========================================================= -->
+    <!--
+      CÓMO EDITAR TUS DATOS DE CONTACTO:
+      - En el botón de WhatsApp: cambia "584120000000" por tu número con código de país (sin + ni espacios).
+      - En el botón de Correo: cambia "contacto@btwebstudio.com" por tu correo real.
+      - También actualiza el número en script.js (const WHATSAPP_NUMBER) para el formulario.
+    -->
+    <section class="section contact" id="contacto">
+      <div class="container">
+        <div class="contact__wrapper reveal">
+          <div class="contact__info">
+            <span class="section__eyebrow">Contacto Directo</span>
+            <h2 class="section__title">¿Tienes una idea o proyecto en mente?</h2>
+            <p class="contact__text">
+              Escríbeme para cotizar tu proyecto o hacer cualquier pregunta sin compromiso. Respondo personalmente para asesorarte en la mejor solución para tu negocio.
+            </p>
+
+            <div class="contact__direct-buttons">
+              <!-- Botón directo de WhatsApp -->
+              <a
+                href="https://wa.me/584141463987?text=Hola%20Bruno%2C%20me%20interesa%20cotizar%20un%20proyecto%20web."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--whatsapp"
+                id="direct-whatsapp-btn"
+              >
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.016-1.297-4.984-4.328-5.141-4.531-.141-.203-1.219-1.625-1.219-3.109s.766-2.203 1.047-2.5c.266-.297.594-.375.797-.375.203 0 .391.016.563.016.188 0 .438-.063.672.516.25.609.844 2.078.922 2.234.078.156.125.344.031.547-.094.203-.156.328-.313.5-.156.172-.313.391-.453.516-.156.141-.313.297-.141.594.172.297.781 1.281 1.672 2.078 1.156 1.031 2.125 1.344 2.422 1.5.297.141.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.406-.25.672-.156.266.094 1.719.813 2.016.953.297.156.484.219.563.344.078.125.078.719-.172 1.422z"/>
+                </svg>
+                WhatsApp: +58 414-1463987
+              </a>
+
+              <!-- Botón directo de Correo Electrónico -->
+              <a
+                href="mailto:btwebstudio6@gmail.com?subject=Consulta%20sobre%20proyecto%20web"
+                class="btn btn--secondary"
+                id="direct-email-btn"
+              >
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+                btwebstudio6@gmail.com
+              </a>
+            </div>
+          </div>
+
+          <!-- Formulario sencillo de contacto visual -->
+          <form class="contact__form" id="contact-form" novalidate>
+            <div class="form__group">
+              <label for="contact-name" class="form__label">Nombre</label>
+              <input
+                type="text"
+                id="contact-name"
+                name="name"
+                class="form__input"
+                placeholder="Tu nombre o empresa"
+                required
+              />
+            </div>
+
+            <div class="form__group">
+              <label for="contact-channel" class="form__label">Correo o WhatsApp</label>
+              <input
+                type="text"
+                id="contact-channel"
+                name="channel"
+                class="form__input"
+                placeholder="ejemplo@correo.com o +58 412..."
+                required
+              />
+            </div>
+
+            <div class="form__group">
+              <label for="contact-message" class="form__label">Mensaje</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="4"
+                class="form__input form__textarea"
+                placeholder="Cuéntame brevemente qué necesitas para tu proyecto..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">
+              Enviar mensaje por WhatsApp
+            </button>
+
+            <!-- Mensaje de confirmación amigable -->
+            <div class="form__feedback" id="form-feedback" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER (PIE DE PÁGINA)
+       ========================================================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">© 2026 BT Web Studio · Desarrollado por Bruno Tovar.</p>
+      <a href="#inicio" class="footer__top" aria-label="Volver arriba">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       MODAL DE DETALLES DEL PROYECTO
+       (Muestra información funcional sin exponer código fuente)
+       ========================================================= -->
+  <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" aria-label="Cerrar detalles" data-modal-close>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+      <span class="modal__tag" id="modal-category"></span>
+      <h3 class="modal__title" id="modal-title"></h3>
+
+      <!-- Galería interactiva de capturas (visible cuando el proyecto tiene capturas) -->
+      <div class="modal__gallery" id="modal-gallery" hidden>
+        <div class="modal__gallery-stage">
+          <button type="button" class="modal__gallery-nav modal__gallery-nav--prev" id="gallery-prev" aria-label="Captura anterior">
+            &#10094;
+          </button>
+          <img src="" alt="" class="modal__gallery-img" id="gallery-main-img" />
+          <button type="button" class="modal__gallery-nav modal__gallery-nav--next" id="gallery-next" aria-label="Siguiente captura">
+            &#10095;
+          </button>
+        </div>
+        <div class="modal__gallery-caption" id="gallery-caption"></div>
+        <div class="modal__gallery-thumbs" id="gallery-thumbs" role="tablist" aria-label="Miniaturas de capturas"></div>
+      </div>
+
+      <p class="modal__desc" id="modal-description"></p>
+      <h4 class="modal__subtitle">Características principales</h4>
+      <ul class="modal__list" id="modal-features"></ul>
+      <div class="modal__actions">
+        <a href="#contacto" class="btn btn--primary" id="modal-quote-btn" target="_blank" rel="noopener noreferrer" data-modal-close>
+          Cotizar una solución similar
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts principales -->
+  <script src="script.js"></script>
+</body>
+</html>
